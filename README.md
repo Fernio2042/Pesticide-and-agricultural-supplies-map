@@ -86,7 +86,7 @@ label{display:block;margin-top:8px;font-size:13px;color:var(--muted)}
 </div>
 <script>
 const $=id=>document.getElementById(id);
-const SUPABASE_URL='lceumaaqmnwybnzvzmjt';
+const SUPABASE_URL='https://lceumaaqmnwybnzvzmjt.supabase.co';
 const SUPABASE_KEY='sb_publishable_BR-7iay8hmNI7kzQgQOrjA_7gz1Mki5';
 let stores=[],sel=null,editing=null,placing=false,db=null,markers=[],fitted=false,delArmed=false,tileFail=false,temp=null;
 const map=L.map('map',{zoomControl:false}).setView([-17.75,178.0],8);
